@@ -10,6 +10,7 @@ creative commons **CC-BY-NC-ND**
 * Getters
     * [getImageWidht()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree----getImageWidht)
     * [getImageHeight()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--getImageHeight)
+    * [getlineHeight()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--getlineHeight)
 * Setters
 * Public methods
 ### Item
