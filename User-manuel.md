@@ -22,8 +22,23 @@ creative commons **CC-BY-NC-ND**
     * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--free)
     * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--freeChildren)
 ### Item
-* Constructor
+* [Constructor](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--Contructor)
 * Getters
+    * [getTitle.s()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--getTitle)
+    * [getImage()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--getImage)
+    * [hasCheckBox.b()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--hasCheckBox)
+    * [isExpanded.b()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--isExpanded)
 * Setters
+    * [setTitle(title.s)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setTitle)
+    * [setImage(image)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setImage)
+    * [setCheckBox(state.b)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setCheckBox)
+    * [setExpanded(state.b)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setExpanded)
 * Public methods
+    * [addChild(item)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--addChild)
+    * [setData(value.l)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setData)
+    * [getData()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--getData)
+    * [setSelectedCallback(callback)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setSelectedCallback)
+    * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--free)
+    * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--freeChildren)
+
 
