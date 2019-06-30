@@ -16,6 +16,11 @@ creative commons **CC-BY-NC-ND**
     * [setImageHeight(height)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setImageHeight)
     * [setlineHeight(height)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setlineHeight)
 * Public methods
+    * [addChild(item)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--addChild)
+    * [setSelectedCallback(callback)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setSelectedCallback)
+    * [build()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--build)
+    * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--free)
+    * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--freeChildren)
 ### Item
 * Constructor
 * Getters
