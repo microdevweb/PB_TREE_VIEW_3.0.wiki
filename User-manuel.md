@@ -1,4 +1,4 @@
-# Pb tree view version (3.0) beta 3
+# Pb tree view version (3.0) beta 4
 
 ## Usage licence
 creative commons **CC-BY-NC-ND**
@@ -22,9 +22,11 @@ creative commons **CC-BY-NC-ND**
 * Public methods
     * [addChild(item)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--addChild)
     * [setSelectedCallback(callback)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setSelectedCallback)
+    * [removeItem(item)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--removeItem)
     * [build()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--build)
     * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--free)
     * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--freeChildren)
+
 ### Item
 * [Constructor](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--Contructor)
 * Getters
@@ -45,7 +47,6 @@ creative commons **CC-BY-NC-ND**
     * [addButton(button)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--addButton)
     * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--free)
     * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--freeChildren)
-
 ### Button
 * [Contructor](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--Constructor)
 * Getters
