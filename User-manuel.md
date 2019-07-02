@@ -42,4 +42,13 @@ creative commons **CC-BY-NC-ND**
     * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--free)
     * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--freeChildren)
 
-
+### Button
+* [Contructor](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--Constructor)
+* Getters
+    * [getImage()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--getImage)
+    * [getToolTip.s()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--getToolTip)
+    * [getCallback()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--getCallback)
+* Setters
+    * [setImage(image)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--setImage)
+    * [setToolTip(text.s)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--setToolTip)
+    * [setCallback(callback)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--setCallback)
