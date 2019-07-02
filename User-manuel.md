@@ -38,6 +38,7 @@ creative commons **CC-BY-NC-ND**
     * [setData(value.l)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setData)
     * [getData()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--getData)
     * [setSelectedCallback(callback)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--setSelectedCallback)
+    * [addButton(button)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--addButton)
     * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--free)
     * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--freeChildren)
 
