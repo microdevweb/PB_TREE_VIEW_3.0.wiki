@@ -11,10 +11,14 @@ creative commons **CC-BY-NC-ND**
     * [getImageWidht()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree----getImageWidht)
     * [getImageHeight()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--getImageHeight)
     * [getlineHeight()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--getlineHeight)
+    * [getButtonWidth()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--getButtonWidth)
+    * [getButtonHeight()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--getButtonHeight)
 * Setters
     * [setImageWidht(width)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree---setImageWidht)
     * [setImageHeight(height)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setImageHeight)
     * [setlineHeight(height)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setlineHeight)
+    * [setButtonWidth(width)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--setButtonWidth)
+    * [setButtonHeight(height)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--setButtonHeight)
 * Public methods
     * [addChild(item)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--addChild)
     * [setSelectedCallback(callback)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setSelectedCallback)
