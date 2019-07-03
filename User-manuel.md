@@ -1,4 +1,4 @@
-# Pb tree view version (3.0) beta 4
+# Pb tree view version (3.0) beta 5
 
 ## Usage licence
 creative commons **CC-BY-NC-ND**
@@ -19,6 +19,11 @@ creative commons **CC-BY-NC-ND**
     * [setlineHeight(height)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setlineHeight)
     * [setButtonWidth(width)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--setButtonWidth)
     * [setButtonHeight(height)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--setButtonHeight)
+    * [setColors(back,front,line)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setColors)
+    * [setSelectedColors(back,front)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setSelectedColors)
+    * [setTolltipColors(back,front)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setTolltipColors)
+    * [setExpandedIcons(expanded,collapsed)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setExpandedIcons)
+    * [setCheckedIcons(checked,unChecked)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setCheckedIcons)
 * Public methods
     * [addChild(item)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--addChild)
     * [setSelectedCallback(callback)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Tree--setSelectedCallback)
