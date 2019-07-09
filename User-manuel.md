@@ -1,4 +1,4 @@
-# Pb tree view version (3.0) beta 6
+# Pb tree view version (3.0) beta 7
 
 ## Usage licence
 creative commons **CC-BY-NC-ND**
@@ -52,6 +52,7 @@ creative commons **CC-BY-NC-ND**
     * [addButton(button)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--addButton)
     * [free()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--free)
     * [freeChildren()](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--freeChildren)
+    * [enableDragEvent(target)](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Item--enableDragEvent)
 ### Button
 * [Contructor](https://github.com/microdevweb/PB_TREE_VIEW_3.0/wiki/Button--Constructor)
 * Getters
