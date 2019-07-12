@@ -1,4 +1,4 @@
-# Pb tree view version (3.0) beta 7
+# Pb tree view version (3.0) beta 8
 
 ## Usage licence
 creative commons **CC-BY-NC-ND**
